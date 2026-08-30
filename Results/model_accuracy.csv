@@ -1,0 +1,6 @@
+metric,value
+accuracy,0.9181092567637608
+late_orders,7825.0
+ontime_orders,88644.0
+training_size,77175.0
+test_size,19294.0
